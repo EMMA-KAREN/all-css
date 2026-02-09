@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Rules Matched to HTML</title>
+
+    <!-- Link the CSS reference file -->
+    <link rel="stylesheet" href="css-reference.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+1. BODY STYLING
+(body selector in CSS)
+===================================================== -->
+<!-- 
+The body element automatically uses:
+- background-color
+- font-family
+- text color
+-->
+<h1>CSS + HTML Matching Examples</h1>
+
+
+<!-- =====================================================
+2. TEXT STYLING
+(h1, h2, p, utility classes)
+===================================================== -->
+<section class="box">
+    <h2>Text Styling</h2>
+
+    <p>This paragraph uses the default <code>p</code> styling.</p>
+
+    <p class="text-center">This text is centered using .text-center</p>
+
+    <p class="bold">This text is bold using .bold</p>
+
+    <p class="italic">This text is italic using .italic</p>
+
+    <p class="uppercase">this text becomes uppercase</p>
+</section>
+
+
+<!-- =====================================================
+3. COLORS & BACKGROUNDS
+(.bg-primary, .bg-dark, .highlight)
+===================================================== -->
+<section class="box bg-primary">
+    <p>This section uses .bg-primary</p>
+</section>
+
+<section class="box bg-dark">
+    <p>This section uses .bg-dark</p>
+</section>
+
+<p class="highlight">This text is highlighted</p>
+
+
+<!-- =====================================================
+4. BOX MODEL
+(.box class)
+===================================================== -->
+<!-- 
+.box demonstrates:
+- width
+- padding
+- margin
+- border
+- border-radius
+-->
+<div class="box">
+    This div shows the CSS box model.
+</div>
+
+
+<!-- =====================================================
+5. DISPLAY TYPES
+(.block, .inline, .inline-block, .none)
+===================================================== -->
+<div class="block box">Block element (takes full width)</div>
+
+<span class="inline">Inline element</span>
+<span class="inline">Inline element</span>
+
+<div class="inline-block box">Inline-block element</div>
+
+<div class="none">You cannot see this (display: none)</div>
+
+
+<!-- =====================================================
+6. WIDTH & HEIGHT
+(.full-width, .half-width, .max-width)
+===================================================== -->
+<div class="box full-width">Full width box</div>
+
+<div class="box half-width">Half width box</div>
+
+<div class="box max-width">Max width box</div>
+
+
+<!-- =====================================================
+7. LINKS & STATES
+(a, :hover, :active, :visited)
+===================================================== -->
+<p>
+    <a href="#">Hover and click this link</a>
+</p>
+
+
+<!-- =====================================================
+8. IMAGES
+(img, .rounded, .circle)
+===================================================== -->
+<img src="images/sample.jpg" alt="Sample"
+     class="rounded" width="200">
+
+<img src="images/sample.jpg" alt="Sample"
+     class="circle" width="200">
+
+
+<!-- =====================================================
+9. LISTS
+(ul, ol styling)
+===================================================== -->
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+
+<ol>
+    <li>Design</li>
+    <li>Develop</li>
+    <li>Deploy</li>
+</ol>
+
+
+<!-- =====================================================
+10. TABLES
+(table, th, td)
+===================================================== -->
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Role</th>
+    </tr>
+    <tr>
+        <td>Alex</td>
+        <td>Developer</td>
+    </tr>
+</table>
+
+
+<!-- =====================================================
+11. FORMS
+(input, textarea, select, button)
+===================================================== -->
+<form class="box">
+    <label>Name</label>
+    <input type="text">
+
+    <label>Message</label>
+    <textarea></textarea>
+
+    <label>Course</label>
+    <select>
+        <option>HTML</option>
+        <option>CSS</option>
+    </select>
+
+    <button type="submit">Submit</button>
+</form>
+
+
+<!-- =====================================================
+12. POSITIONING
+(.relative, .absolute, .fixed, .sticky)
+===================================================== -->
+<div class="relative box">
+    Relative Parent
+
+    <div class="absolute box">
+        Absolute Child
+    </div>
+</div>
+
+<div class="fixed box">
+    Fixed element (stays on screen)
+</div>
+
+<div class="sticky box">
+    Sticky element (sticks on scroll)
+</div>
+
+
+<!-- =====================================================
+13. FLEXBOX
+(.flex-container, .flex-item)
+===================================================== -->
+<div class="flex-container box">
+    <div class="flex-item">Item 1</div>
+    <div class="flex-item">Item 2</div>
+    <div class="flex-item">Item 3</div>
+</div>
+
+
+<!-- =====================================================
+14. GRID
+(.grid-container, .grid-item)
+===================================================== -->
+<div class="grid-container box">
+    <div class="grid-item">Grid 1</div>
+    <div class="grid-item">Grid 2</div>
+    <div class="grid-item">Grid 3</div>
+</div>
+
+
+<!-- =====================================================
+15. SHADOWS & EFFECTS
+(.shadow, .text-shadow)
+===================================================== -->
+<div class="box shadow">
+    This box has a shadow
+</div>
+
+<p class="text-shadow">This text has a shadow</p>
+
+
+<!-- =====================================================
+16. TRANSITIONS
+(.transition-box)
+===================================================== -->
+<div class="box transition-box">
+    Hover me to see transition
+</div>
+
+
+<!-- =====================================================
+17. RESPONSIVE DESIGN
+(@media query)
+===================================================== -->
+<!-- 
+Resize the browser screen.
+When width is below 768px:
+- font size reduces
+- grid becomes one column
+-->
+
+<footer class="box text-center">
+    End of CSS + HTML Matching Examples
+</footer>
+
+</body>
+</html>
